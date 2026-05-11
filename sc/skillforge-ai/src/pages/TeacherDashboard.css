@@ -1,0 +1,104 @@
+.teacher-dashboard .dashboard-header {
+  margin-bottom: 2rem;
+}
+
+.teacher-dashboard .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.teacher-dashboard .stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.teacher-dashboard .stat-icon {
+  background: rgba(var(--primary-rgb), 0.1);
+  padding: 1rem;
+  border-radius: 12px;
+  color: var(--primary);
+}
+
+.teacher-dashboard .stat-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.2rem;
+}
+
+.teacher-dashboard .stat-info p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.teacher-dashboard .grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.teacher-dashboard .grid-cols-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.teacher-dashboard .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.teacher-dashboard .activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.teacher-dashboard .activity-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.teacher-dashboard .activity-main span {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.teacher-dashboard .activity-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.teacher-dashboard .activity-meta .time {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.teacher-dashboard .bar-chart-mock {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 200px;
+  padding-top: 2rem;
+}
+
+.teacher-dashboard .bar {
+  width: 40px;
+  background: linear-gradient(to top, var(--primary), var(--secondary));
+  border-radius: 4px 4px 0 0;
+  transition: height 1s ease-out;
+}
+
+@media (max-width: 768px) {
+  .teacher-dashboard .grid-cols-2 {
+    grid-template-columns: 1fr;
+  }
+}
